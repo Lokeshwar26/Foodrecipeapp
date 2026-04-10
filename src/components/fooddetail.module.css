@@ -1,0 +1,165 @@
+.outbox {
+  background: linear-gradient(
+    190deg,
+    #1a0b2e 0%,
+    #2d1b4e 25%,
+    #1a1a2e 50%,
+    #0f0f0f 75%,
+    #1a0b2e 100%
+  );
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  color: beige;
+  font-family: monospace;
+  font-weight: lighter;
+  margin: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.outbox:hover {
+  transform: translateY(-5px);
+}
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+.outbox img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: block;
+  margin: 20px auto;
+  transition: transform 0.3s ease;
+  border: 2px solid rgba(255, 228, 196, 0.3);
+}
+
+.outbox img:hover {
+  transform: scale(1.02);
+}
+
+/* Heading styles */
+.outbox h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ffd89b, #c7e9fb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.outbox h2,
+.outbox h3 {
+  color: #ffd89b;
+  border-left: 4px solid #ffd89b;
+  padding-left: 15px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+/* Span styling (Cuisine & Dietary Type) */
+.outbox span {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.outbox span strong {
+  color: #ffd89b;
+  font-size: 1.1rem;
+}
+.outbox hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ffd89b,
+    #ffd89b,
+    transparent
+  );
+  margin: 25px 0;
+}
+.outbox div:nth-of-type(3) {
+  line-height: 1.8;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+.outbox ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.outbox li {
+  background: rgba(255, 228, 196, 0.1);
+  padding: 12px 15px;
+  margin: 5px 0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  border-left: 3px solid #ffd89b;
+}
+
+.outbox li:hover {
+  background: rgba(255, 228, 196, 0.2);
+  transform: translateX(5px);
+}
+@media (max-width: 768px) {
+  .outbox {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .outbox h1 {
+    font-size: 1.8rem;
+  }
+
+  .outbox span {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .outbox ul {
+    grid-template-columns: 1fr;
+  }
+}
+.outbox::-webkit-scrollbar {
+  width: 8px;
+}
+
+.outbox::-webkit-scrollbar-track {
+  background: #1a0b2e;
+  border-radius: 10px;
+}
+
+.outbox::-webkit-scrollbar-thumb {
+  background: #ffd89b;
+  border-radius: 10px;
+}

@@ -1,0 +1,46 @@
+.itemcont {
+  width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  overflow: hidden;
+  margin: 20px;
+  font-family: monospace;
+  text-align: center;
+}
+.itemimage {
+  max-width: 60%;
+  height: auto;
+  margin: 30px;
+  border-radius: 15px;
+}
+.itemimage:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+.itemname {
+  font-size: 30px;
+  font-weight: lighter;
+  margin: 20px;
+  color: azure;
+  margin-left: 40px;
+  margin-top: 20px;
+}
+.buttonitem {
+  background-color: indigo;
+  size: 20px;
+  width: 150px;
+  height: auto;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  font-family: monospace;
+  color: aliceblue;
+  cursor: pointer;
+}
+.buttonitem:hover {
+  background-color: rebeccapurple;
+  transform: scale(1.05);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}

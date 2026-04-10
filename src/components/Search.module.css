@@ -1,0 +1,19 @@
+.searchcontainer {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  margin-top: 20px;
+  width: 300px;
+  position: relative;
+}
+.searchinput {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid whitesmoke;
+  font-family: monospace;
+  padding: 10px 50px;
+  background-color: transparent;
+  color: bisque;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  font-size: medium;
+}
